@@ -4,4 +4,4 @@
 
 # Racing/Battling
 
-The core of Scar Speed lies in racing other players while battling them tactically using **Power-Ups** to destroy the competition. Power-Ups are the unique ingredient which can turn the tide of any race/battle; only if used wisely. The game incorporates various **[game modes](https://www.notion.so/Game-Modes-378f5d99fb324920b7227ae84994fab2)** which require the players to strategize accordingly.
+The core of Scar Speed lies in racing other players while battling them tactically using **Power-Ups** to destroy the competition. Power-Ups are the unique ingredient which can turn the tide of any race/battle; only if used wisely. The game incorporates various **[[game modes]]** which require the players to strategize accordingly.
