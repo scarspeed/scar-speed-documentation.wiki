@@ -1,4 +1,4 @@
-WHITEPAPER
+**WHITEPAPER**
 
 - [[Introduction]]
 - [[The World of Scar Speed]]
