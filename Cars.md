@@ -10,9 +10,11 @@ If and when cars participate in a competitive event and win, a badge gets added 
 
 Each car will comprise 5 core stats that the player can adjust when they receive the car (NFT). Different stats combinations will represent varying degrees of gameplay. Each player will have the ability to adjust the core stats (points/stars) when they purchase a car (NFT). However, keep in mind, that making a change the second time - will bear a cost.
 
-```
-ℹ️ Customization: Each player will be given 10 points/stars to allot to each car.
-```
+---
+
+**Customization:** Each player will be given 10 points/stars to allot to each car.
+
+---
 
 ### Acceleration
 
