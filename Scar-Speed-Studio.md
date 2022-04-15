@@ -14,7 +14,7 @@ The workshop is where players can make cars unique to their liking via **customi
 
 # Marketplace
 
-Visit the marketplace to purchase customizations from a huge selection of body parts, paint jobs, skins, wheels, spoilers, and more. See **[Marketplace](https://www.notion.so/Marketplace-91e2eee625774524876487624c473ef8)** for details.
+Visit the marketplace to purchase customizations from a huge selection of body parts, paint jobs, skins, wheels, spoilers, and more. See **[[Marketplace]]** for details.
 
 # Exclusive NFT Drops
 
@@ -38,4 +38,4 @@ Players can show off their collections to the world.
 
 # Car Factory
 
-This is where you can keep yourself updated with the car (NFT) manufacturing (minting) progress. See **[Car Factory](https://www.notion.so/Car-Factory-72e1ed0dce3f42ef9e5ed19bde1266af)** for details.
+This is where you can keep yourself updated with the car (NFT) manufacturing (minting) progress. See **[[Car Factory]]** for details.
