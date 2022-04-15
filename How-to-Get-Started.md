@@ -1,0 +1,1 @@
+In order to become a part of the Scar Speed universe players need to own at least one car. In addition to cars, players can also purchase other NFTs that can modify the appearance of their cars.
