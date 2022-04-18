@@ -28,3 +28,8 @@ You earn points for destroying the opponents, as well as landing **Bonus Shots**
 ## Last Man Standing
 
 Last Man Standing is a Battle Royale mode in which, the goal is to be the last player standing by eliminating all other opponents. Once an opponent gets destroyed they will not re-spawn. For this reason, in this mode the health of all cars is 5 times greater than what it normally is. The only Power-Ups available in this mode are Barge, Mine, Bolt, and Shield.
+
+---
+
+| Previous: [[Game Modes]] | Next: [[Power-Ups]] |
+| :---: | :---: |
