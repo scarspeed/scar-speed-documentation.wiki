@@ -2,7 +2,7 @@ Scar Speed offers a wide array of content to be purchased for use in-game. Mostl
 
 ---
 
-**NB:** There is exclusive content that is **not** available on the Marketplace
+:information_source: There is exclusive content that is **not** available on the Marketplace
 and can _only be acquired_ through participating in special events, car
 manufacturing (Car Factory), etc.
 
