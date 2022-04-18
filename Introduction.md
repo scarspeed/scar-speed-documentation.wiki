@@ -12,5 +12,7 @@ Scar Speed is purely a skill-based game. This means that the outcome of the game
 
 At its core, Scar Speed is a play-to-earn game, built on top of cutting-edge blockchain technologies, that allow players to truly own their game earnings as NFTs and cryptocurrencies. The game revolves around a player-owned economy where players buy, sell, and trade resources they earn in the game. Players also have the ability to "create" resources which they can then keep for themselves or sell to other players for profit (more on that later).
 
+---
+
 | Next: [[The World of Scar Speed]] |
 | :---: |
