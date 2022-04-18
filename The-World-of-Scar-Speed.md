@@ -28,5 +28,7 @@ The game also has a day/night cycle with one Scar Speed day being 12 real-world 
 
 Throughout the world, limited time special events will appear as a means to bring about new and unique game content and time-exclusive game modes. This also means that (sometimes) these special events are the only way to get game content that is not available elsewhere (not even the marketplace); once the special event expires that game content is gone forever.
 
+---
+
 | Previous: [[Introduction]] | Next: [[Scar Speed Studio]] |
 | :---: | :---: |
