@@ -12,7 +12,7 @@ Each car will comprise 5 core stats that the player can adjust when they receive
 
 ---
 
-**Customization:** Each player will be given 10 points/stars to allot to each car.
+:information_source: **Customization:** Each player will be given 10 points/stars to allot to each car.
 
 ---
 
