@@ -5,3 +5,8 @@
 # Racing/Battling
 
 The core of Scar Speed lies in racing other players while battling them tactically using **Power-Ups** to destroy the competition. Power-Ups are the unique ingredient which can turn the tide of any race/battle; only if used wisely. The game incorporates various **[[game modes]]** which require the players to strategize accordingly.
+
+---
+
+| Previous: [[Scar Speed Studio]] | Next: [[Game Modes]] |
+| :---: | :---: |
