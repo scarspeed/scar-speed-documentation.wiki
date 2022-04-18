@@ -40,5 +40,7 @@ Players can show off their collections to the world.
 
 This is where you can keep yourself updated with the car (NFT) manufacturing (minting) progress. See **[[Car Factory]]** for details.
 
+---
+
 | Previous: [[The World of Scar Speed]] | Next: [[Gameplay]] |
 | :---: | :---: |
