@@ -11,3 +11,8 @@ Free mode does not affect the player's rank. See **[[Ranking System]]** for deta
 # Contest Events
 
 Contest Events are a serious matter for the avid Scar Speed player as winning or losing will affect the player's [rank](https://github.com/scarspeed/scar-speed-documentation/wiki/Ranking-System). Contest Events are free to enter. The winning positions are rewarded with wSS. There are different types of Contest Events in Scar Speed. See **[[Contest Events]]** for details.
+
+---
+
+| Previous: [[Gameplay]] | Next: [[Contest Events]] |
+| :---: | :---: |
