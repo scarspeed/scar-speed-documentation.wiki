@@ -43,3 +43,8 @@ Causes all opponents to drop their items, shrink and drive slowly for a while.
 ## Smoke Screen
 
 Sprays ink on all racers to reduce visibility for a short while except for the player who initiated the blooper.
+
+---
+
+| Previous: [[Contest Events]] | Next: [[Ranking System]] |
+| :---: | :---: |
